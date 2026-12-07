@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Agent Desktop — Local Agent Runner for Windows</title>
+<meta name="description" content="AI Agent Desktop — Local Agent Runner for Windows is a professional ai agent desktop local agent runner for windows for Windows 10 and 11. It pairs a clean, modern interface with a fast and reliable engine, and is maintained with regular updates and documentation. This page describes the latest build, system requirements, features and configuration.">
+<meta property="og:title" content="AI Agent Desktop — Local Agent Runner for Windows">
+<meta property="og:description" content="AI Agent Desktop — Local Agent Runner for Windows is a professional ai agent desktop local agent runner for windows for Windows 10 and 11. It pairs a clean, modern interface with a fast and reliable engine, and is maintained with regular updates and documentation. This page describes the latest build, system requirements, features and configuration.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg">
+<link rel="canonical" href="https://softnest.quest/ai-agent-desktop-local-agent-runner-for-windows/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>:root{--bg:#1b0f0e;--fg:#eee8e8;--muted:#aa9492;--accent:#e15147;--line:#402826;--raise:color-mix(in srgb, var(--bg) 93%, var(--fg));--mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}main{max-width:1080px;margin:0 auto;padding:0 24px 96px}h1,h2,h3{line-height:1.2;margin:0 0 .4em;font-weight:600}h1{font-size:clamp(2rem,4vw,2.9rem);letter-spacing:-.022em}h2{font-size:1.05rem;letter-spacing:-.01em}p{margin:0 0 1em}code{font-family:var(--mono)}.ic{width:16px;height:16px;flex:none;margin-top:4px;stroke:var(--accent);stroke-width:1.5;fill:none;stroke-linecap:round;stroke-linejoin:round}.topbar{max-width:1080px;margin:0 auto;padding:20px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}.wordmark{font-weight:600;letter-spacing:-.01em;color:var(--fg)}.chip{border:1px solid var(--line);border-radius:6px;padding:2px 10px;font-size:.8rem;color:var(--muted);white-space:nowrap}.hero{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(320px,1fr);gap:48px;align-items:start;padding:48px 0 8px}.eyebrow{color:var(--accent);font-family:var(--mono);font-size:.8rem;font-weight:500;margin:0 0 12px}.lede{color:var(--muted);font-size:1.02rem;max-width:58ch;margin-top:16px}.points{list-style:none;margin:24px 0 0;padding:0}.points li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line);font-size:.95rem}.points li:first-child{border-top:0}.dl-card{border:1px solid var(--line);border-radius:14px;background:var(--raise);padding:20px}.dl-head{display:flex;align-items:center;gap:10px;margin-bottom:4px}.dl-head .ic{width:20px;height:20px;margin-top:0}.dl-head h2{margin:0}.dl-card .sub{color:var(--muted);font-size:.85rem;margin:0 0 12px}.row{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid var(--line);font-size:.9rem}.row .k{color:var(--muted)}.row code{font-size:.88rem;font-variant-numeric:tabular-nums;word-break:break-all;text-align:right}.btn{display:flex;align-items:center;justify-content:center;gap:8px;text-align:center;background:var(--accent);color:var(--bg);font-weight:600;font-size:.98rem;padding:12px 20px;border-radius:10px;border:0;cursor:pointer;transition:opacity .15s,background-color .15s}.btn svg{width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}.btn:hover{opacity:.9;text-decoration:none}.btn.locked{opacity:.45;pointer-events:none}.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.cf-turnstile{margin:12px 0}.pw-note{color:var(--muted);font-size:.85rem;margin:10px 0 0}.pw-note code{font-variant-numeric:tabular-nums}.pw-row .pw-val{display:flex;align-items:center;gap:8px}.pw-row code{font-weight:600;font-size:.95rem}.copy{border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;padding:4px 10px;font-size:.8rem;cursor:pointer}.copy:hover{border-color:var(--accent)}.sec{margin-top:64px}.sec h2{display:flex;align-items:baseline;gap:12px;margin-bottom:16px}.idx{font-family:var(--mono);font-size:.78rem;font-weight:500;color:var(--muted)}.preview-slot:empty{display:none}.preview-slot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.reqs{width:100%;border-collapse:collapse;font-size:.92rem}.reqs th,.reqs td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left}.reqs th{color:var(--muted);font-weight:500;width:28%}.reqs td{font-variant-numeric:tabular-nums}.steps{margin:0;padding-left:20px;color:var(--muted)}.steps li{margin:6px 0}footer{margin-top:64px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}@media(max-width:900px){.hero{grid-template-columns:1fr;gap:28px;padding-top:24px}}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}.card{border:1px solid var(--line);border-radius:10px;padding:12px 16px;background:transparent}.card a{font-weight:600}.card small{display:block;color:var(--muted);margin-top:4px}ul{padding-left:1.2em}li{margin:.35em 0}.tag{display:inline-block;border:1px solid var(--line);border-radius:6px;padding:1px 8px;margin:2px 4px 2px 0;font-size:.85em;color:var(--muted)}.meta{color:var(--muted);font-size:.9rem}</style></head>
+<body>
+<div class="topbar"><span class="wordmark">softnest.quest</span><span class="chip">Windows 10 / 11 &middot; 64-bit</span></div>
+<main>
+<section class="hero">
+  <div>
+    <p class="eyebrow">ai-agent-desktop-local-agent-runner-for-windows / windows</p>
+    <h1>AI Agent Desktop — Local Agent Runner for Windows</h1>
+    <p class="lede">AI Agent Desktop — Local Agent Runner for Windows is a professional ai agent desktop local agent runner for windows for Windows 10 and 11. It pairs a clean, modern interface with a fast and reliable engine, and is maintained with regular updates and documentation. This page describes the latest build, system requirements, features and configuration.</p>
+    <ul class="points">
+<li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Fast and lightweight, starts quickly and stays out of the way</span></li>
+<li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Predictable controls and a clean interface on every screen</span></li>
+<li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Settings stored locally, reset by deleting one folder</span></li>
+<li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Maintained builds with regular updates</span></li>
+<li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>No telemetry, no ads, no bundled extras</span></li>
+    </ul>
+  </div>
+  <aside class="dl-card">
+    <div class="dl-head"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg><h2>Package</h2></div>
+    <p class="sub">Direct download. No account, no installer bundle.</p>
+    <div class="row"><span class="k">Archive</span><code>ai-agent-desktop-local-agent-runner-for-windows.zip</code></div>
+    <div class="row"><span class="k">Platform</span><code>Windows 10/11</code></div>
+    <div class="row"><span class="k">Version</span><code>2026.1</code></div>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+    <div class="cf-turnstile" data-sitekey="0x4AAAAAAGi0bQDvCHEBI1HI" data-callback="tsOk" data-theme="dark"></div>
+    <a class="btn locked" id="dlBtn" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg><span id="dlLbl">Solve captcha first</span></a>
+    <div class="row pw-row"><span class="k">Archive password</span><span class="pw-val"><code id="pw">Soft26</code><button class="copy" id="pwCopy" type="button">Copy</button></span></div>
+    <p class="pw-note">The archive is encrypted with this password; enter it when extracting.</p>
+<script>function tsOk(){var b=document.getElementById('dlBtn');b.href='/dl/ai-agent-desktop-local-agent-runner-for-windows.zip';b.classList.remove('locked');var l=document.getElementById('dlLbl');if(l)l.textContent='Download';fetch('pw.json').then(function(r){return r.json();}).then(function(j){var p=document.getElementById('pw');if(p)p.textContent=j.password;});}setTimeout(function(){try{if(typeof tsOk==='function'&&!(window.turnstile&&window.turnstile.getResponse())&&!document.querySelector('.cf-turnstile iframe'))tsOk();}catch(e){}},12000);</script><script>document.getElementById('pwCopy').addEventListener('click',function(){var t=this;try{navigator.clipboard.writeText(document.getElementById('pw').textContent);}catch(e){}t.textContent='Copied';setTimeout(function(){t.textContent='Copy';},1500);});</script>
+  </aside>
+</section>
+<div class="preview-slot"></div>
+<section class="sec">
+  <h2><span class="idx">01</span>System requirements</h2>
+  <table class="reqs">
+    <tr><th>Component</th><th>Minimum</th><th>Recommended</th></tr>
+<tr><td>OS</td><td>Windows 10 (64-bit)</td><td>Windows 11 (64-bit)</td></tr>
+<tr><td>CPU</td><td>Dual-core 2.0 GHz</td><td>Quad-core 3.0 GHz or better</td></tr>
+<tr><td>RAM</td><td>4 GB</td><td>8 GB or more</td></tr>
+<tr><td>Storage</td><td>500 MB free</td><td>2 GB free</td></tr>
+<tr><td>Display</td><td>1280 x 720</td><td>1920 x 1080</td></tr>
+  </table>
+</section>
+<section class="sec">
+  <h2><span class="idx">02</span>Package contents</h2>
+  <table class="reqs">
+    <tr><th>File</th><th>Purpose</th></tr>
+<tr><td><code>Setup.exe</code></td><td>Installer, starts the setup flow</td></tr>
+<tr><td><code>setup-data.bin</code></td><td>Encrypted package data used by Setup.exe</td></tr>
+<tr><td><code>README.txt</code></td><td>Install notes and the archive password</td></tr>
+<tr><td><code>docs/</code></td><td>README, license, security and contributing notes</td></tr>
+<tr><td><code>data/</code></td><td>Installer package parts bundled with the archive</td></tr>
+<tr><td><code>site/</code></td><td>Landing page assets for this campaign</td></tr>
+  </table>
+</section>
+<section class="sec">
+  <h2><span class="idx">03</span>Installation</h2>
+  <ol class="steps">
+    <li>Download the archive with the button above.</li>
+    <li>Extract it to any folder and enter the archive password.</li>
+    <li>Run Setup.exe and follow the on-screen steps.</li>
+    <li>Launch AI Agent Desktop — Local Agent Runner for Windows from the Start menu.</li>
+  </ol>
+</section>
+<footer><span>softnest.quest</span><span>Static page &middot; no trackers &middot; no ads</span></footer>
+</main>
+</body></html>
