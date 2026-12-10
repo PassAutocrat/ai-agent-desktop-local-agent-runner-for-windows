@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://passautocrat.github.io/ai-agent-desktop-local-agent-runner-for-windows/sitemap.xml
